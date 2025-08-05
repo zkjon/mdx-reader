@@ -1,4 +1,4 @@
-# 📚 Company Tutorial Center
+# 📚 MDX Reader
 
 A modern and minimalist system for managing company tutorials and documentation, built with Next.js 14, MDX and Tailwind CSS.
 
@@ -172,9 +172,11 @@ Each tutorial should include these metadata:
 3. Request review from a colleague
 4. Keep your tutorials updated
 
+Please note that this project is released with a [Code of Conduct](CODE_OF_CONDUCT.md). By participating in this project you agree to abide by its terms.
+
 ## 📄 License
 
-This project is for internal company use.
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
