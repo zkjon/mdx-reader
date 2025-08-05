@@ -1,0 +1,145 @@
+---
+title: "How to create your first tutorial"
+description: "Step-by-step guide to create and structure effective tutorials on our platform"
+category: "Getting started"
+author: "Documentation Team"
+lastUpdated: "2024-01-15"
+readTime: "5 min"
+tags: ["tutorial", "documentation", "mdx", "guide"]
+---
+
+# How to create your first tutorial
+
+Welcome to the company tutorial system! This guide will help you create effective and well-structured tutorials.
+
+## What is MDX?
+
+MDX is a Markdown extension that allows you to use React components within your documents. This means you can create rich and interactive content.
+
+## Basic tutorial structure
+
+Every tutorial should start with metadata in YAML format:
+
+```yaml
+---
+title: "Your tutorial title"
+description: "Brief and clear description"
+category: "Appropriate category"
+author: "Your name"
+lastUpdated: "2024-01-15"
+readTime: "X min"
+tags: ["tag1", "tag2", "tag3"]
+---
+```
+
+## Elements you can use
+
+### Headers
+
+Use headers to structure your content:
+
+```markdown
+# Main header (H1)
+## Section (H2)
+### Subsection (H3)
+```
+
+### Lists
+
+You can create ordered and unordered lists:
+
+- Item 1
+- Item 2
+- Item 3
+
+1. First step
+2. Second step
+3. Third step
+
+### Code
+
+For inline code use `backticks`. For code blocks:
+
+```javascript
+function greet(name) {
+  console.log(`Hello, ${name}!`)
+}
+
+greet("World")
+```
+
+### Quotes
+
+> Quotes are useful for highlighting important information or references.
+
+### Links
+
+You can create [links to external resources](https://example.com) or to other tutorials.
+
+### Tables
+
+| Element | Description | Use |
+|---------|-------------|-----|
+| H1-H3 | Headers | Structure |
+| Code | Examples | Demonstration |
+| Lists | Steps | Organization |
+
+## Special components
+
+Our system includes custom components:
+
+<Alert type="info">
+  💡 **Tip:** Use alerts to highlight important information.
+</Alert>
+
+<Alert type="warning">
+  ⚠️ **Warning:** Be careful with this step.
+</Alert>
+
+<Alert type="success">
+  ✅ **Success:** You have completed this step correctly!
+</Alert>
+
+<Alert type="error">
+  ❌ **Error:** Something went wrong, check the previous steps.
+</Alert>
+
+## Best practices
+
+### 1. Be clear and concise
+- Use simple and direct language
+- Avoid unnecessary technical jargon
+- Explain complex concepts step by step
+
+### 2. Structure your content
+- Use headers to organize sections
+- Include an introduction and conclusion
+- Number steps when appropriate
+
+### 3. Include examples
+- Provide example code
+- Use screenshots when helpful
+- Show both correct and incorrect approaches
+
+### 4. Keep it updated
+- Regularly review your tutorials
+- Update the modification date
+- Request feedback from the team
+
+## How to publish your tutorial
+
+1. **Create the file**: Save your tutorial as `tutorial-name.mdx` in the `content/` folder
+2. **Check the format**: Make sure the metadata is correct
+3. **Test locally**: Run `bun dev` to see how it looks
+4. **Request review**: Ask a colleague to review your content
+5. **Publish**: Once approved, your tutorial will appear automatically
+
+## Additional resources
+
+- [Markdown Guide](https://www.markdownguide.org/)
+- [MDX Documentation](https://mdxjs.com/)
+- [Available Components](/components)
+
+---
+
+Do you have questions about creating tutorials? Contact the documentation team or start a discussion in our Slack channel.
